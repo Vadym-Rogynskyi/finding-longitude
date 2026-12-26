@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finding Longitude</title>
+<meta name="description" content="Sailors always knew how far north they were. East and west was a guess, and the guess killed people. The fix was a clock.">
+<meta property="og:title" content="Finding Longitude">
+<meta property="og:description" content="Sailors always knew how far north they were. East and west was a guess, and the guess killed people. The fix was a clock.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/finding-longitude/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/finding-longitude/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E3B43">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="h"><div><h1>Lost at noon</h1><p>North and south are easy. Measure how high the sun climbs and look it up. East and west have no such landmark, because the Earth never stops turning. Drag the globe.</p><p id="gt" aria-live="polite" style="font-weight:700;color:var(--o)"></p></div><svg id="gl" viewBox="-300 -300 600 600" role="img" aria-label="Turning globe"></svg></div><section><h2>Time is distance</h2><p>The Earth turns 360 degrees in twenty-four hours. That is fifteen degrees every hour, or one degree every four minutes. So if you know what time it is at home, and you know what time it is where you are, the difference tells you how far around the world you have come.</p><p>Local time is free: it is noon when the sun is highest. Home time needs a clock that still works after weeks of heat, damp, salt and being thrown about. In 1700 there was no such thing.</p></section><section class="g"><h2>Cross the Atlantic</h2><p>You are bound for Barbados. Steer east or west until your calculation puts you above the island, then turn south. Your clock was set in London. Choose one.</p><div class="b" id="ck"></div><div id="sea"></div><p id="lg" aria-live="polite"></p><div class="b"><button id="gw">Sail west one day</button><button id="ge">Back east half a day</button><button id="gs">Turn south for land</button><button id="rs">Start again</button></div></section><section><h2>What a mistake costs</h2><p>Set how many seconds your clock gains or loses each day, over a six-week voyage.</p><input type="range" id="er" min="0" max="120" value="10" aria-label="Seconds per day"><div id="ms" aria-live="polite"></div><p>In 1707 a British fleet returning from Gibraltar thought it was safely in the Channel. It was on the rocks of the Isles of Scilly. Four ships went down with well over a thousand men, perhaps two thousand. How much longitude was to blame is debated, but the public anger was real.</p><p>In 1714 Parliament offered up to £20,000, a fortune, to anyone who could fix longitude to within half a degree. That meant a clock that lost less than two minutes in the whole crossing.</p></section><section class="c" id="cl"></section><section><h2>The carpenter’s argument</h2><p>John Harrison was a joiner from Lincolnshire who taught himself clockmaking. He worked on the problem for most of his life. In 1761 his fourth machine, which looks like a large pocket watch, sailed to Jamaica in the care of his son. On arrival it was about five seconds slow.</p><p>The judges suspected luck, changed the terms and asked for more tests. Some of them preferred a rival method that used the Moon. He was paid in pieces, and got the last large sum in 1773, after the king took his side. He was eighty.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
